@@ -1,0 +1,4 @@
+/* Ruta: frontend/src/componentes/MapaAcademico/MapaAcademico.css */
+.mapa-academico > .acciones-fila { margin: 24px 0; }
+.mapa-academico > .materias { margin-bottom: 28px; }
+.mapa-academico > .simulador { max-width: 620px; }

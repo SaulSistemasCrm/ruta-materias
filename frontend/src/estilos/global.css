@@ -1,0 +1,40 @@
+/* Ruta: frontend/src/estilos/global.css */
+
+@import './variables.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-text);
+  font-size: var(--text-body);
+  color: var(--color-ink);
+  background-color: var(--color-gallery-white);
+  line-height: 1.47;
+  letter-spacing: -0.374px;
+}
+
+button {
+  font-family: var(--font-text);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  color: var(--color-apple-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

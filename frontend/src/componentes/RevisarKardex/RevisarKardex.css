@@ -1,0 +1,15 @@
+/* Ruta: frontend/src/componentes/RevisarKardex/RevisarKardex.css */
+.resumen-revision { display: flex; flex-wrap: wrap; gap: 24px; padding: 22px 0; font-size: 14px; }
+.resumen-revision strong { font-size: 22px; font-weight: 600; margin-right: 5px; }
+.revisar-kardex__tabla { overflow-x: auto; margin-bottom: 20px; }
+.revisar-kardex table { border-collapse: collapse; width: 100%; min-width: 850px; font-size: 13px; text-align: left; }
+.revisar-kardex caption { text-align: left; font-size: 12px; color: #707070; padding-bottom: 12px; }
+.revisar-kardex th { font-weight: 500; color: #707070; padding: 12px 8px; border-bottom: 1px solid #d6d6d6; }
+.revisar-kardex td { padding: 12px 8px; border-bottom: 1px solid #e6e6e8; }
+.revisar-kardex td strong { font-weight: 500; display: block; min-width: 180px; }
+.revisar-kardex small { display: block; color: #707070; font-size: 11px; margin-top: 4px; }
+.revisar-kardex select, .revisar-kardex__nota { border: 1px solid #d6d6d6; background: white; border-radius: 10px; padding: 9px; font: inherit; max-width: 230px; }
+.revisar-kardex__nota { width: 76px; }
+.revisar-kardex details { max-width: 280px; margin-top: 5px; }
+.revisar-kardex summary { cursor: pointer; color: #0066cc; font-size: 11px; }
+.fila-excluida { opacity: .55; }

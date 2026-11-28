@@ -1,0 +1,68 @@
+/* Ruta: frontend/src/estilos/variables.css */
+
+:root {
+  /* Colores */
+  --color-gallery-white: #ffffff;
+  --color-studio-mist: #f5f5f7;
+  --color-paper-frost: #fafafc;
+  --color-hairline-silver: #d6d6d6;
+  --color-control-gray: #e6e6e8;
+  --color-ink: #1d1d1f;
+  --color-slate: #707070;
+  --color-steel: #86868b;
+  --color-apple-blue: #0066cc;
+  --color-pricing-blue: #0071e3;
+  --color-launch-orange: #b64400;
+
+  /* Estados de materias */
+  --color-estado-aprobada: #1a7f37;
+  --color-estado-aprobada-bg: #d1f0da;
+  --color-estado-habilitada: #0071e3;
+  --color-estado-habilitada-bg: #ddeeff;
+  --color-estado-bloqueada: #707070;
+  --color-estado-bloqueada-bg: #f0f0f2;
+
+  /* Tipografía */
+  --font-display: 'SF Pro Display', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-text: 'SF Pro Text', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala tipográfica */
+  --text-nav: 12px;
+  --text-small: 14px;
+  --text-body: 17px;
+  --text-heading: 24px;
+  --text-hero: 40px;
+
+  /* Pesos */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Espaciado */
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-28: 28px;
+  --spacing-32: 32px;
+  --spacing-40: 40px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --section-gap: 90px;
+  --card-padding: 28px;
+  --element-gap: 20px;
+
+  /* Radios */
+  --radius-card: 28px;
+  --radius-pill: 9999px;
+  --radius-badge: 0px;
+  --radius-input: 980px;
+  --radius-nav: 20px;
+  --radius-link: 10px;
+
+  /* Sombras */
+  --shadow-subtle: rgb(230, 230, 232) 0px 0px 0px 1px;
+  --shadow-subtle-2: rgb(134, 134, 139) 0px 0px 0px 1px;
+}

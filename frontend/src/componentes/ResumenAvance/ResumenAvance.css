@@ -1,0 +1,83 @@
+/* Ruta: frontend/src/componentes/ResumenAvance/ResumenAvance.css */
+
+.resumen-avance {
+  background: var(--color-gallery-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding);
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-16);
+}
+
+.resumen-avance__titulo {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+  letter-spacing: 0.228px;
+}
+
+.resumen-avance__metricas {
+  display: flex;
+  gap: var(--spacing-20);
+  flex-wrap: wrap;
+}
+
+.resumen-avance__metrica {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.resumen-avance__numero {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+}
+
+.resumen-avance__numero--aprobadas {
+  color: var(--color-estado-aprobada);
+}
+
+.resumen-avance__numero--habilitadas {
+  color: var(--color-estado-habilitada);
+}
+
+.resumen-avance__numero--bloqueadas {
+  color: var(--color-estado-bloqueada);
+}
+
+.resumen-avance__label {
+  font-size: 11px;
+  color: var(--color-slate);
+  letter-spacing: -0.12px;
+}
+
+.resumen-avance__barra-contenedor {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.resumen-avance__barra-etiqueta {
+  font-size: 11px;
+  color: var(--color-slate);
+  letter-spacing: -0.12px;
+}
+
+.resumen-avance__barra {
+  width: 100%;
+  height: 6px;
+  background: var(--color-control-gray);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.resumen-avance__barra-progreso {
+  height: 100%;
+  background: var(--color-estado-aprobada);
+  border-radius: var(--radius-pill);
+  transition: width 0.4s ease;
+}

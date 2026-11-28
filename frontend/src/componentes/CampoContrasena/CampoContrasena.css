@@ -1,0 +1,42 @@
+/* Ruta: frontend/src/componentes/CampoContrasena/CampoContrasena.css */
+.campo-contrasena {
+  position: relative;
+  width: 100%;
+}
+
+.campo-contrasena .campo-contrasena__entrada {
+  padding-right: 48px;
+}
+
+.campo-contrasena__alternar {
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  background: transparent;
+  color: var(--color-slate);
+  cursor: pointer;
+}
+
+.campo-contrasena__alternar:hover:not(:disabled) {
+  background: var(--color-studio-mist);
+  color: var(--color-ink);
+}
+
+.campo-contrasena__alternar:focus-visible {
+  outline: 2px solid var(--color-apple-blue);
+  outline-offset: 1px;
+}
+
+.campo-contrasena__alternar:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}

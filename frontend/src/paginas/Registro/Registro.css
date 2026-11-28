@@ -1,0 +1,83 @@
+/* Ruta: frontend/src/paginas/Registro/Registro.css */
+.registro__contenido {
+  padding-top: 34px;
+  padding-bottom: 40px;
+}
+
+.registro__tarjeta {
+  padding: 32px 36px;
+}
+
+.registro__antetitulo {
+  font-size: 9px !important;
+  letter-spacing: 1px;
+  color: var(--color-launch-orange) !important;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.registro__formulario {
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.registro__ayuda {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--color-slate);
+}
+
+.registro__vista {
+  margin-top: 34px;
+}
+
+.registro__beneficios {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.registro__beneficios li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.registro__beneficio-icono {
+  width: 44px;
+  height: 44px;
+  background: var(--color-gallery-white);
+  border-radius: 50%;
+  border: 1px solid var(--color-control-gray);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.registro__beneficio-icono svg { width: 22px; height: 22px; }
+.registro__beneficios h2 { font-size: 14px; font-weight: 500; line-height: 1.3; margin-bottom: 5px; }
+.registro__beneficios p { font-size: 11px; line-height: 1.5; color: var(--color-slate); }
+.registro__beneficio-numero { font-size: 10px; color: var(--color-slate); margin-left: auto; align-self: flex-start; padding-top: 5px; }
+
+@media (max-width: 1050px) and (min-width: 761px) {
+  .registro__tarjeta { padding: 28px; }
+  .registro__beneficios li { gap: 12px; }
+  .registro__beneficios h2 { font-size: 13px; }
+  .registro__beneficio-numero { display: none; }
+}
+
+@media (max-width: 760px) {
+  .registro__contenido { padding-top: 22px; gap: 26px; }
+  .registro .iniciar-sesion__presentacion h1 { font-size: clamp(32px, 8.4vw, 44px); margin-bottom: 0; }
+  .registro .iniciar-sesion__introduccion { display: none; }
+  .registro__tarjeta { padding: 28px; }
+  .registro__antetitulo { margin-bottom: 12px; }
+  .registro__formulario { gap: 16px; }
+}
+
+@media (max-width: 360px) {
+  .registro__tarjeta { padding: 24px; }
+}

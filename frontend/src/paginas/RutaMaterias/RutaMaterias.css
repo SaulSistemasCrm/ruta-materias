@@ -1,0 +1,177 @@
+/* Ruta: frontend/src/paginas/RutaMaterias/RutaMaterias.css */
+
+.ruta-materias {
+  min-height: 100vh;
+  background: var(--color-gallery-white);
+}
+
+/* Barra de navegación */
+.ruta-materias__nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--color-control-gray);
+  padding: 0 var(--spacing-32);
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ruta-materias__nav-titulo {
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.228px;
+  color: var(--color-ink);
+}
+
+.ruta-materias__nav-acciones {
+  display: flex;
+  gap: var(--spacing-12);
+  align-items: center;
+}
+
+.ruta-materias__nav-boton {
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.12px;
+  transition: all 0.1s ease;
+}
+
+.ruta-materias__nav-boton--demo {
+  background: transparent;
+  color: var(--color-ink);
+  box-shadow: var(--shadow-subtle-2);
+}
+
+.ruta-materias__nav-boton--demo:hover {
+  background: var(--color-studio-mist);
+}
+
+.ruta-materias__nav-boton--simular {
+  background: var(--color-pricing-blue);
+  color: #ffffff;
+}
+
+.ruta-materias__nav-boton--simular:hover {
+  background: #0062c3;
+}
+
+.ruta-materias__nav-boton--simular-activo {
+  background: var(--color-ink);
+  color: #ffffff;
+}
+
+.ruta-materias__nav-boton--simular-activo:hover {
+  background: #333336;
+}
+
+/* Hero */
+.ruta-materias__hero {
+  text-align: center;
+  padding: var(--spacing-64) var(--spacing-32) var(--spacing-40);
+  background: var(--color-gallery-white);
+}
+
+.ruta-materias__hero-kicker {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.231px;
+  color: var(--color-launch-orange);
+  margin-bottom: var(--spacing-8);
+}
+
+.ruta-materias__hero-titulo {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -1.2px;
+  line-height: 1.05;
+  color: var(--color-ink);
+  margin-bottom: var(--spacing-16);
+}
+
+.ruta-materias__hero-subtitulo {
+  font-size: var(--text-small);
+  color: var(--color-slate);
+  letter-spacing: -0.224px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.ruta-materias__hero-modo-simulacion {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  margin-top: var(--spacing-16);
+  padding: 8px 20px;
+  border-radius: var(--radius-pill);
+  background: var(--color-estado-habilitada-bg);
+  color: var(--color-estado-habilitada);
+  font-size: 13px;
+  font-weight: var(--weight-medium);
+}
+
+/* Contenido principal */
+.ruta-materias__contenido {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-32) var(--spacing-64);
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: var(--spacing-40);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .ruta-materias__contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .ruta-materias__panel-lateral {
+    order: -1;
+  }
+}
+
+.ruta-materias__panel-lateral {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+  position: sticky;
+  top: 64px;
+}
+
+/* Aviso modo simulación */
+.ruta-materias__aviso-simulacion {
+  font-size: 12px;
+  color: var(--color-estado-habilitada);
+  letter-spacing: -0.12px;
+  padding: var(--spacing-8) var(--spacing-12);
+  background: var(--color-estado-habilitada-bg);
+  border-radius: var(--radius-link);
+}
+
+/* Disclaimer */
+.ruta-materias__disclaimer {
+  text-align: center;
+  font-size: 11px;
+  color: var(--color-steel);
+  letter-spacing: -0.12px;
+  padding: var(--spacing-16) var(--spacing-32);
+  border-top: 1px solid var(--color-hairline-silver);
+  background: var(--color-studio-mist);
+}
+
+/* Guardando */
+.ruta-materias__guardando {
+  font-size: 12px;
+  color: var(--color-slate);
+  letter-spacing: -0.12px;
+}

@@ -1,0 +1,45 @@
+/* Ruta: frontend/src/paginas/Panel/Panel.css */
+.panel { min-height: 100vh; background: #fff; }
+.panel__nav { min-height: 64px; padding: 12px max(24px, calc((100vw - 1160px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid #e6e6e8; }
+.panel__marca { font-size: 19px; font-weight: 600; letter-spacing: -.5px; color: #1d1d1f; text-align: left; }
+.panel__marca span { display: block; font-size: 10px; font-weight: 400; color: #707070; letter-spacing: 0; margin-top: 2px; }
+.panel__nav-acciones { display: flex; align-items: center; gap: 20px; }
+.panel__usuario { font-size: 12px; color: #707070; }
+.panel__contenido { max-width: 1160px; margin: auto; padding: 64px 24px 90px; }
+.panel__hero { text-align: center; padding-bottom: 42px; }
+.panel__hero h1 { font-size: clamp(44px, 6.8vw, 80px); font-weight: 600; line-height: 1.05; letter-spacing: -1.2px; margin: 18px 0 20px; }
+.panel__hero h1 span { color: #707070; }
+.panel__hero > p:last-child { font-size: 19px; line-height: 1.5; color: #707070; }
+.panel__avance { display: flex; justify-content: center; gap: clamp(24px, 7vw, 90px); padding: 28px; background: #f5f5f7; border-radius: 28px; margin-bottom: 42px; }
+.panel__avance > div { display: flex; flex-direction: column; text-align: center; gap: 6px; }
+.panel__avance strong { font-size: 32px; font-weight: 600; line-height: 1; }
+.panel__avance strong span { font-size: 22px; color: #86868b; font-weight: 400; }
+.panel__avance > div > span { font-size: 12px; color: #707070; }
+.panel__pestanas { display: flex; gap: 32px; padding: 0 0 18px; border-bottom: 1px solid #d6d6d6; margin-bottom: 42px; overflow-x: auto; }
+.panel__pestanas button { color: #707070; font-size: 15px; white-space: nowrap; display: flex; gap: 8px; align-items: center; padding: 6px 0; }
+.panel__pestanas button > span { font-size: 11px; color: #86868b; }
+.panel__pestanas button[aria-current] { color: #1d1d1f; font-weight: 600; }
+.panel__pestanas button[aria-current] > span { color: #0066cc; }
+.panel h2 { font-size: clamp(28px, 3.5vw, 40px); font-weight: 600; line-height: 1.1; letter-spacing: -1px; margin-bottom: 16px; }
+.etiqueta-seccion { font-size: 12px; color: #b64400; font-weight: 500; letter-spacing: .1px; margin-bottom: 14px; }
+.texto-secundario { color: #707070; font-size: 15px; line-height: 1.5; }
+.nota { color: #707070; font-size: 12px; line-height: 1.6; margin-top: 18px; }
+.superficie { background: #f5f5f7; border-radius: 28px; padding: 32px; }
+.boton-principal, .boton-secundario { padding: 10px 20px; font-size: 12px; border-radius: 9999px; font-family: inherit; line-height: 1.4; }
+.boton-principal { color: #fff; background: #0071e3; }
+.boton-secundario { color: #1d1d1f; border: 1px solid #86868b; background: transparent; }
+.enlace-boton { color: #0066cc; font-size: 13px; padding: 6px 0; }
+.acciones-fila { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; margin-top: 24px; }
+.aviso-error { background: #fff2f0; color: #9e2d23; border-radius: 16px; padding: 16px 20px; font-size: 14px; margin: 16px 0 24px; overflow-wrap: anywhere; }
+.aviso-exito { background: #f1f7f3; color: #246045; border-radius: 16px; padding: 16px 20px; font-size: 14px; margin: 16px 0 24px; }
+.aviso-error button { display: block; margin-top: 8px; }
+.panel__pendiente { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; background: #f5f5f7; border-radius: 20px; padding: 18px 24px; margin-bottom: 24px; font-size: 14px; }
+.panel__pie { border-top: 1px solid #e6e6e8; background: #f5f5f7; padding: 28px max(24px, calc((100vw - 1112px) / 2)); }
+.panel__pie strong { font-size: 13px; font-weight: 600; }
+.panel__pie p { font-size: 11px; color: #707070; margin-top: 8px; max-width: 650px; }
+.panel__cargando { text-align: center; padding: 48px; color: #707070; }
+.solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.panel button:disabled { cursor: not-allowed; opacity: .5; }
+.panel :focus-visible { outline: 2px solid #0071e3; outline-offset: 4px; }
+@media (max-width: 600px) { .panel__usuario { display: none; } .panel__nav { padding: 14px 20px; } .panel__contenido { padding: 40px 20px 60px; } .panel__hero > p:last-child { font-size: 16px; } .panel__avance { gap: 20px; padding: 22px 12px; } .panel__avance strong { font-size: 25px; } .panel__avance > div > span { font-size: 10px; } .panel__pestanas { gap: 22px; } .superficie { padding: 24px 18px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }

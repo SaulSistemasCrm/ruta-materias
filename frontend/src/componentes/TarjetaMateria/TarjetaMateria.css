@@ -1,0 +1,171 @@
+/* Ruta: frontend/src/componentes/TarjetaMateria/TarjetaMateria.css */
+
+.tarjeta-materia {
+  background: var(--color-gallery-white);
+  border-radius: var(--radius-card);
+  padding: var(--card-padding);
+  box-shadow: var(--shadow-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-12);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+  cursor: default;
+  position: relative;
+  min-height: 140px;
+}
+
+.tarjeta-materia:hover {
+  box-shadow: var(--shadow-subtle-2);
+}
+
+/* Estados */
+.tarjeta-materia--aprobada {
+  background: #f0faf3;
+  box-shadow: rgb(26, 127, 55, 0.25) 0px 0px 0px 1.5px;
+}
+
+.tarjeta-materia--habilitada {
+  box-shadow: rgb(0, 113, 227, 0.3) 0px 0px 0px 1.5px;
+}
+
+.tarjeta-materia--habilitada.tarjeta-materia--seleccionada {
+  box-shadow: rgb(0, 113, 227, 0.8) 0px 0px 0px 2px;
+  background: #e8f1ff;
+}
+
+.tarjeta-materia--bloqueada {
+  opacity: 0.65;
+}
+
+/* Cabecera */
+.tarjeta-materia__cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+}
+
+.tarjeta-materia__codigo {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.228px;
+  color: var(--color-slate);
+}
+
+.tarjeta-materia__semestre {
+  font-size: 11px;
+  color: var(--color-steel);
+  letter-spacing: -0.12px;
+}
+
+/* Nombre */
+.tarjeta-materia__nombre {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  line-height: 1.21;
+  letter-spacing: -0.1px;
+  color: var(--color-ink);
+}
+
+/* Estado */
+.tarjeta-materia__estado {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  font-size: 12px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.12px;
+}
+
+.tarjeta-materia__estado-icono {
+  font-size: 13px;
+}
+
+.tarjeta-materia__estado--aprobada {
+  color: var(--color-estado-aprobada);
+}
+
+.tarjeta-materia__estado--habilitada {
+  color: var(--color-estado-habilitada);
+}
+
+.tarjeta-materia__estado--bloqueada {
+  color: var(--color-estado-bloqueada);
+}
+
+/* Requisitos pendientes */
+.tarjeta-materia__pendientes {
+  font-size: 12px;
+  color: var(--color-slate);
+  letter-spacing: -0.12px;
+  line-height: 1.4;
+}
+
+/* Botón seleccionar simulación */
+.tarjeta-materia__boton-simular {
+  margin-top: auto;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.12px;
+  transition: background 0.1s ease;
+  align-self: flex-start;
+}
+
+.tarjeta-materia__boton-simular--inactivo {
+  background: transparent;
+  color: var(--color-ink);
+  box-shadow: var(--shadow-subtle-2);
+}
+
+.tarjeta-materia__boton-simular--inactivo:hover {
+  background: var(--color-studio-mist);
+}
+
+.tarjeta-materia__boton-simular--activo {
+  background: var(--color-pricing-blue);
+  color: #ffffff;
+}
+
+.tarjeta-materia__boton-simular--activo:hover {
+  background: #0062c3;
+}
+
+/* Botón aprobar/desaprobar */
+.tarjeta-materia__boton-aprobar {
+  position: absolute;
+  top: var(--spacing-16);
+  right: var(--spacing-16);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: background 0.15s ease;
+}
+
+.tarjeta-materia__boton-aprobar--aprobar {
+  background: transparent;
+  color: var(--color-steel);
+  box-shadow: var(--shadow-subtle);
+}
+
+.tarjeta-materia__boton-aprobar--aprobar:hover {
+  background: var(--color-estado-aprobada-bg);
+  color: var(--color-estado-aprobada);
+}
+
+.tarjeta-materia__boton-aprobar--desaprobar {
+  background: var(--color-estado-aprobada-bg);
+  color: var(--color-estado-aprobada);
+}
+
+.tarjeta-materia__boton-aprobar--desaprobar:hover {
+  background: #f7c8d0;
+  color: #b91c1c;
+}

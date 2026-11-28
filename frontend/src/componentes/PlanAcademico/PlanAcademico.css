@@ -1,0 +1,20 @@
+/* Ruta: frontend/src/componentes/PlanAcademico/PlanAcademico.css */
+.plan-academico { border-top: 1px solid #d6d6d6; padding-top: 48px; margin-top: 48px; }
+.plan-academico__encabezado { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.plan-academico__encabezado h2 { max-width: 700px; }
+.plan-academico__cifras { text-align: right; min-width: 120px; }
+.plan-academico__cifras strong { display: block; font-size: 56px; line-height: 1; font-weight: 600; letter-spacing: -2px; }
+.plan-academico__cifras span { font-size: 12px; color: #707070; }
+.plan-academico__etapas { list-style: none; padding: 0; margin: 36px 0; display: grid; gap: 32px; }
+.plan-academico__etapas > li { display: grid; grid-template-columns: 190px 1fr; gap: 28px; }
+.plan-academico__etiqueta > span { display: block; font-size: 12px; color: #0066cc; margin-bottom: 8px; }
+.plan-academico__etiqueta h3 { font-size: 23px; font-weight: 600; }
+.plan-academico__etiqueta p { font-size: 13px; color: #707070; margin-top: 8px; }
+.plan-academico__materias { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 16px; }
+.plan-academico__materias article { padding: 24px; border-radius: 28px; background: #f5f5f7; }
+.plan-academico__codigo { font-size: 11px; color: #0066cc; margin-bottom: 12px; }
+.plan-academico__materias h4 { font-size: 19px; font-weight: 600; line-height: 1.2; margin-bottom: 10px; }
+.plan-academico__materias article > p:not([class]), .plan-academico__materias small { font-size: 13px; color: #707070; }
+.plan-academico__materias small { display: block; margin-top: 16px; font-size: 11px; }
+.plan-academico__condiciones { padding-top: 20px; border-top: 1px solid #e6e6e8; }
+@media (max-width: 600px) { .plan-academico__encabezado { display: block; } .plan-academico__cifras { text-align: left; margin-top: 20px; } .plan-academico__etapas > li { grid-template-columns: 1fr; gap: 16px; } }

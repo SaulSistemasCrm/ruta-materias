@@ -1,0 +1,12 @@
+/* Ruta: frontend/src/componentes/ObjetivoProfesional/ObjetivoProfesional.css */
+.objetivo-profesional__opciones { border: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 28px 0; min-width: 0; }
+.objetivo-profesional__opcion { padding: 28px; border-radius: 28px; background: #f5f5f7; cursor: pointer; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; position: relative; outline: 1px solid transparent; transition: outline-color .15s; }
+.objetivo-profesional__opcion--activa { outline-color: #0066cc; }
+.objetivo-profesional__opcion input { position: absolute; right: 24px; top: 28px; accent-color: #0071e3; }
+.objetivo-profesional__numero { font-size: 13px; color: #707070; }
+.objetivo-profesional__opcion strong { font-size: 23px; line-height: 1.15; font-weight: 600; max-width: 240px; }
+.objetivo-profesional__opcion > span:not([class]) { font-size: 14px; color: #707070; flex: 1; }
+.objetivo-profesional__eleccion { color: #0066cc; font-size: 12px; margin-top: 10px; }
+.limite-etapa { font-size: 14px; display: flex; align-items: center; gap: 12px; }
+.limite-etapa select { border: 1px solid #86868b; border-radius: 9999px; padding: 8px 30px 8px 16px; background: white; font: inherit; }
+@media (max-width: 760px) { .objetivo-profesional__opciones { grid-template-columns: 1fr; } }

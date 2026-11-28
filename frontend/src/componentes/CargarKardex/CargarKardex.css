@@ -1,0 +1,7 @@
+/* Ruta: frontend/src/componentes/CargarKardex/CargarKardex.css */
+.cargar-kardex { max-width: 780px; margin: auto; }
+.cargar-kardex__zona { display: flex; flex-direction: column; align-items: center; gap: 12px; border: 1px dashed #86868b; border-radius: 28px; padding: 36px 20px; margin: 28px 0; text-align: center; background: white; }
+.cargar-kardex__zona input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.cargar-kardex__icono { font-size: 36px; color: #0066cc; line-height: 1; }
+.cargar-kardex__zona strong { overflow-wrap: anywhere; }
+.descarga-demo { display: inline-block; font-size: 13px; margin-top: 14px; }

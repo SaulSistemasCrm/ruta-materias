@@ -1,0 +1,39 @@
+/* Ruta: frontend/src/componentes/Materias/Materias.css */
+
+.materias {
+  width: 100%;
+}
+
+.materias__semestre-titulo {
+  font-family: var(--font-display);
+  font-size: var(--text-small);
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.228px;
+  color: var(--color-slate);
+  margin-bottom: var(--spacing-16);
+  padding-bottom: var(--spacing-8);
+  border-bottom: 1px solid var(--color-hairline-silver);
+}
+
+.materias__semestre-bloque {
+  margin-bottom: var(--spacing-40);
+}
+
+.materias__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--element-gap);
+}
+
+.materias__cargando,
+.materias__error,
+.materias__vacio {
+  text-align: center;
+  padding: var(--spacing-64);
+  color: var(--color-slate);
+  font-size: var(--text-small);
+}
+
+.materias__error {
+  color: #b91c1c;
+}
